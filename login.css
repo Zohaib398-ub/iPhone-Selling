@@ -1,0 +1,408 @@
+@media (max-width: 1368px) {
+    nav a {
+        padding: 15px;
+    }
+
+    .hero-section-content,
+    .winter-discover-content,
+    .men-pants-discover-content {
+        margin-left: 20px;
+    }
+
+    .policy-section div {
+        padding: 40px 60px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .lang-curtr-div {
+        order: 0;
+    }
+
+    .search-div-mob {
+        display: block;
+    }
+
+    .search-div-lap {
+        display: none;
+    }
+
+    .nav-outer {
+        display: block;
+    }
+
+    .desktop-nav {
+        justify-content: space-between;
+    }
+
+    nav .nav-outer {
+        padding: 20px;
+    }
+
+    .search {
+        margin: 14px 0px;
+        font-size: 20px;
+    }
+
+    .sec-nav-categories {
+        padding-left: 0px;
+    }
+
+    .sec-nav {
+        margin: 0px;
+    }
+
+    .logo {
+        position: relative;
+        top: 0px;
+    }
+
+    .category {
+        flex: 0 0 27%;
+    }
+
+    .latest-posts {
+        gap: 0px;
+    }
+
+
+    .latest-posts .latest-post {
+        flex: 0 0 calc(25% + 1px);
+
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+
+    .footer .email-box .input {
+        width: 100vw;
+    }
+}
+
+@media (max-width: 1026px) {
+    .search-div-mob {
+        display: none;
+    }
+
+    .search-div-lap {
+        display: block;
+    }
+
+    .categories {
+        display: none;
+    }
+
+    .desktop-nav {
+        gap: 30px;
+    }
+
+    .nav-discount {
+        display: none;
+    }
+
+    .acc-icon,
+    .wishlist-icon {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .hero-section,
+    .arr-sell-sec-outer,
+    .winter-discover-outer,
+    .winter-jackets-prod-outer,
+    .men-pants-discover-outer,
+    .offers-box-div-outer,
+    .reason-to-shop-outer,
+    .about-us-outer {
+        margin-bottom: 80px;
+    }
+
+    .arr-sell-sec .product,
+    .winter-jackets-prod .product {
+        flex-basis: calc(20% - 1px);
+    }
+
+    .special-offer-box .heading-text1 {
+        font-size: 30px;
+    }
+
+    .all-brands-box .content div:first-child p,
+    .special-offer-box .content div:first-child p {
+        top: 30px;
+    }
+
+    .reason-to-shop-div {
+        margin: 0px !important;
+
+    }
+
+    .about-us {
+        flex-direction: column;
+        height: 100vh;
+    }
+
+    .about-us-content {
+        width: 100%;
+    }
+
+
+    .latest-posts .latest-post {
+        flex: 0 0 calc(50% + 1px);
+
+    }
+
+    .policy-section div {
+        padding: 20px 40px;
+    }
+}
+
+@media (max-width: 882px) {
+    .search-div-lap {
+        display: none;
+    }
+
+    .arr-sell-sec .product,
+    .winter-jackets-prod .product {
+        flex-basis: calc(30% - 25px);
+    }
+
+    .special-offer-box .heading-text1 {
+        font-size: 20px;
+    }
+
+    .special-offer-box .heading-text2 {
+        font-size: 12px;
+    }
+
+    .all-brands-box .content div:first-child p,
+    .special-offer-box .content div:first-child p {
+        top: 25px;
+    }
+
+    .reason-to-shop-boxes div {
+        padding: 30px;
+        width: 20%;
+    }
+
+    .category {
+        flex: 0 0 37%;
+    }
+}
+
+@media (max-width: 778px) {
+    .hero-section-content h2 {
+        font-size: 50px;
+    }
+
+    .hero-section-content {
+        text-align: center;
+        width: 100%;
+    }
+
+    .winter-discover-content,
+    .men-pants-discover-content {
+        width: 100%;
+    }
+
+    .winter-discover-content h2,
+    .men-pants-discover-content h2 {
+        font-size: 50px;
+
+    }
+
+    .hero-btns {
+        justify-content: center;
+    }
+
+    .hero-section,
+    .arr-sell-sec-outer,
+    .winter-discover-outer,
+    .winter-jackets-prod-outer,
+    .men-pants-discover-outer,
+    .offers-box-div-outer,
+    .reason-to-shop-outer,
+    .about-us-outer {
+        margin-bottom: 60px;
+    }
+
+    .arr-sell-btns button:first-child {
+        width: 100%;
+    }
+
+    .arr-sell-btns button:nth-child(2),
+    .winter-jackets-prod .btn-view-more-mob {
+        display: none;
+    }
+
+
+    .arr-sell-sec .product,
+    .winter-jackets-prod .product {
+        flex-basis: calc(60% - 1px);
+    }
+
+    .arr-sell-sec .sellers-btn-mob,
+    .winter-jackets-prod .btn-view-more-mob {
+        display: block;
+    }
+
+    .offers-box-div {
+        height: 100vh;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .reason-to-shop-boxes {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .reason-to-shop-boxes div {
+        padding: 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .reason-to-shop-div .heading {
+        font-size: 20px;
+    }
+
+    .category {
+        flex: 0 0 80%;
+        background-position: top;
+
+    }
+
+    .about-us-content-1 .img-para {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    hr {
+        margin: 20px 0px;
+    }
+
+    .about-us-content h2 {
+        flex-direction: row;
+        gap: 10px;
+        font-size: 40px;
+    }
+
+    .logo {
+        flex-wrap: wrap;
+    }
+
+    .about-us-content {
+        gap: 20px;
+    }
+
+    .latest-posts .latest-post {
+        flex: 0 0 calc(100%);
+        box-sizing: border-box;
+    }
+
+    .latest-posts .latest-post img {
+        height: 50%;
+
+    }
+
+    .policy-section div {
+        width: 100%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-outer {
+        padding: 40px 20px !important;
+        gap: 10px;
+    }
+
+    .footer .email-box {
+        gap: 25px;
+    }
+
+    .website-info .logo-lap {
+        display: none;
+    }
+
+    .website-info {
+        flex-direction: column;
+        justify-content: start;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .logo-mob {
+        top: -40px;
+        display: block;
+    }
+}
+
+
+@media (max-width: 425px) {
+
+    .hero-section-content h2 .winter-discover-content h2,
+    .men-pants-discover-content h2 {
+        font-size: 40px;
+    }
+
+    nav a {
+        padding: 7px;
+    }
+
+    .sec-nav-div {
+        padding: 10px;
+    }
+
+    .arr-sell-btns button,
+    .arr-sell-sec .sellers-btn-mob {
+        font-size: 16px;
+        padding: 16px 22px;
+    }
+
+    .reason-to-shop-div {
+        padding: 40px 0px;
+
+    }
+
+    .footer .email-box .input input {
+        font-size: 17px;
+    }
+
+    .footer .email-box .input {
+        padding: 10px 0px;
+        padding-left: 10px;
+    }
+
+}
+
+@media (max-width: 1700px) {
+
+    .arr-sell-sec,
+    .winter-jackets-prod,
+    .offers-box-div,
+    .reason-to-shop-div,
+    .all-categories {
+        margin: 20px;
+    }
+
+    .about-us,
+    .latest-post-outer,
+    .website-info {
+        padding: 20px;
+    }
+
+    .footer-outer {
+        padding: 50px 20px;
+    }
+
+    .website-info .logo-lap {
+        top: -60px;
+    }
+}

@@ -1,0 +1,354 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+header nav ol li {
+    display: inline;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.second {
+    background-color: whitesmoke;
+    padding: 9px;
+    text-align: center;
+}
+
+.second span {
+    color: blue;
+}
+
+.daraz {
+    padding-top: 50px;
+    text-align: center;
+}
+
+.daraz .link {
+    padding-top: 25px;
+    text-decoration: none;
+}
+
+.daraz .link a {
+
+    text-decoration: none;
+    color: blue;
+}
+
+.daraz-img {
+    padding-top: 25px;
+}
+
+.box {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.box .link {
+    padding-top: 25px;
+}
+
+.box .link a {
+    text-decoration: none;
+    color: blue;
+}
+
+.box-img {
+    padding-top: 30px;
+    padding-bottom: 15px;
+}
+
+.outer {
+    display: flex;
+}
+
+.inner1 {
+    width: 49%;
+    height: 400px;
+    background-color: black;
+    margin: 10px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.inner1 a {
+    text-decoration: none;
+    color: blue;
+}
+
+.inner1 img {
+    width: 500px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.inner1 span {
+    color: red;
+}
+
+.third {
+    display: flex;
+}
+
+.inner {
+    width: 49%;
+    height: 450px;
+    background-color: whitesmoke;
+    color: black;
+    text-align: center;
+    margin: 5px;
+    padding-top: 15px;
+}
+
+.inner2 {
+    width: 49%;
+    height: 450px;
+    background-color: rgb(189, 234, 252);
+    color: black;
+    text-align: center;
+    margin: 5px;
+    padding-top: 15px;
+}
+
+.inner img {
+    width: 600px;
+    height: 300px;
+}
+
+.inner2 img {
+    width: 600px;
+}
+
+.inner a {
+    text-decoration: none;
+    color: blue;
+}
+
+.inner2 a {
+    text-decoration: none;
+    color: blue;
+}
+
+.ipad {
+    display: flex;
+    padding-top: 5px;
+    padding-bottom: 40px;
+}
+
+.ipad .ipad-text {
+    text-align: center;
+    padding-top: 10%;
+}
+
+.ipad button {
+    padding: 8px 14px;
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+    border-radius: 22px;
+}
+
+.ipad-text .btn {
+    text-align: left;
+    margin-top: 10px;
+}
+
+.ipad-img {
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+footer li {
+    color: rgb(209, 202, 190);
+}
+
+footer .main-footer {
+    display: flex;
+    justify-content: space-around;
+}
+
+footer li {
+    list-style: none;
+}
+
+footer .fifth p {
+    padding-top: 90px;
+    padding-left: 40px;
+    color: white;
+}
+
+footer .sixth ul li {
+    display: inline;
+    padding-left: 40px;
+    color: white;
+}
+
+/* selling products code */
+.arr-sell-btns button {
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    padding: 20px 30px;
+}
+
+.arr-sell-btns button:first-child {
+    background-color: black;
+    color: white;
+}
+
+.arr-sell-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.arr-sell-sec,
+.winter-jackets-prod {
+    margin: 0px 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.products img {
+    width: 100%;
+}
+
+.arr-sell-sec .products,
+.winter-jackets-prod .products {
+    display: flex;
+    overflow-x: auto;
+    /* Enables horizontal scrolling */
+    gap: 10px;
+    /* Space between products */
+    width: 100%;
+    /* Adjust width to fit your screen */
+}
+
+.arr-sell-sec .products::-webkit-scrollbar,
+.winter-jackets-prod .products::-webkit-scrollbar,
+.latest-posts::-webkit-scrollbar {
+    display: none;
+}
+
+.arr-sell-sec .product,
+.winter-jackets-prod .product {
+    flex-basis: calc(20% - 50px);
+    /* Each product takes 20% width minus the gap */
+    flex-shrink: 0;
+    flex-grow: 0;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.winter-jackets-prod .product {
+    flex-basis: 21.5%;
+}
+
+.arr-sell-sec .review-div,
+.winter-jackets-prod .review-div {
+    display: flex;
+    gap: 10px;
+}
+
+.arr-sell-sec .review-div div i,
+.winter-jackets-prod .review-div div i {
+    font-size: 10px;
+
+}
+
+.arr-sell-sec .product .name p,
+.winter-jackets-prod .product .name p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.arr-sell-sec .product .prices,
+.winter-jackets-prod .product .prices {
+    display: flex;
+    gap: 3px;
+}
+
+.arr-sell-sec .product .prices p:first-child,
+.winter-jackets-prod .product .prices p:first-child {
+    font-size: 22px;
+    color: red;
+}
+
+
+.arr-sell-sec .product .prices p:nth-child(2),
+.winter-jackets-prod .prices p:nth-child(2) {
+    text-decoration: line-through;
+    align-self: center;
+}
+
+.arr-sell-sec .sellers-btn-mob {
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    padding: 20px 30px;
+}
+
+
+.arr-sell-sec .sellers-btn-mob,
+.winter-jackets-prod .btn-view-more-mob {
+    display: none;
+}
+
+.price-outer {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* buttons of iphone specs */
+
+.buy-section {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.buy-now {
+    background-color: #007aff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    /* text-align: center; */
+}
+
+.buy-now:hover {
+    background-color: #0069d9;
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROJECT</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #c6ffdd, #fbd786, #f7797d);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-form {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 350px;
+      animation: fadeIn 0.6s ease-in;
+    }
+
+    .login-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .input-group label {
+      margin-bottom: 5px;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    .input-group input {
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      outline-color: #b3f2fa;
+      transition: border-color 0.3s;
+    }
+
+    .input-group input:focus {
+      border-color: #00d45f;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: blue;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #0fa9be;
+    }
+
+    #loginMessage {
+      text-align: center;
+      margin-top: 10px;
+      color: red;
+      font-size: 0.9em;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-page {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .welcome-text {
+      font-size: 1.1em;
+      color: #333;
+      margin-bottom: 25px;
+      font-weight: 700;
+      font-size: 27px;
+
+    }
+
+    .content {
+      width: 100%;
+      justify-content: center;
+      display: flex;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-page">
+    <p class="welcome-text">Welcome to our iPhone selling website. Please log in to continue.</p>
+
+    <div id="login" class="content">
+      <form class="login-form" onsubmit="return handleLogin(event)">
+        <h2>Login</h2>
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter your username" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit">Login</button>
+        <p id="loginMessage"></p>
+      </form>
+    </div>
+  </div>
+
+
+
+  <script>
+
+    // Simple user database using localStorage
+    if (!localStorage.getItem('users')) {
+      localStorage.setItem('users', JSON.stringify([
+        { email: 'Zohaib', password: '123' }
+      ]));
+    }
+
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+      const users = JSON.parse(localStorage.getItem('users'));
+
+      if (username === "Zohaib" && password === "123") {
+        localStorage.setItem('loggedInUser', username);
+        window.location.href = "index.html";
+      } else {
+        document.getElementById('loginMessage').textContent = "Invalid username or password!";
+      }
+    }
+  </script>
+</body>
+
+</html>
